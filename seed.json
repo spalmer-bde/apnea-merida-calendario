@@ -1,0 +1,345 @@
+{
+ "sesiones": [
+  {
+   "id": "n1797011179482",
+   "date": "2026-12-09",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": "",
+   "plan": "Fun, relax, chill, pulgas locas"
+  },
+  {
+   "id": "s1",
+   "date": "2026-12-12",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s2",
+   "date": "2026-12-14",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s3",
+   "date": "2026-12-16",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s4",
+   "date": "2026-12-19",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s5",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s6",
+   "date": "2026-12-23",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s7",
+   "date": "2026-12-26",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "tbc",
+   "note": "Fechas de fiestas: por confirmar"
+  },
+  {
+   "id": "s8",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "tbc",
+   "note": "Fechas de fiestas: por confirmar"
+  },
+  {
+   "id": "s9",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "tbc",
+   "note": "Fechas de fiestas: por confirmar"
+  },
+  {
+   "id": "s10",
+   "date": "2027-01-02",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "tbc",
+   "note": "Fechas de fiestas: por confirmar"
+  },
+  {
+   "id": "s11",
+   "date": "2027-01-04",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s12",
+   "date": "2027-01-06",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s13",
+   "date": "2027-01-09",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s14",
+   "date": "2027-01-11",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s15",
+   "date": "2027-01-13",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s16",
+   "date": "2027-01-16",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s17",
+   "date": "2027-01-18",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s18",
+   "date": "2027-01-20",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s19",
+   "date": "2027-01-23",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s20",
+   "date": "2027-01-25",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s21",
+   "date": "2027-01-27",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "n1797012146764",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "type": "simulacion",
+   "status": "tbc",
+   "note": "",
+   "plan": "",
+   "lugar": "Acuática Lalo"
+  },
+  {
+   "id": "s22",
+   "date": "2027-01-30",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s23",
+   "date": "2027-02-01",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s24",
+   "date": "2027-02-03",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s25",
+   "date": "2027-02-06",
+   "time": "08:00",
+   "type": "profundidad",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s26",
+   "date": "2027-02-08",
+   "time": "17:00",
+   "type": "estatica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "s27",
+   "date": "2027-02-10",
+   "time": "14:00",
+   "type": "dinamica",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "id": "compe1",
+   "date": "2027-02-11",
+   "time": "",
+   "type": "compe",
+   "status": "ok",
+   "note": "Competencia en Cozumel"
+  },
+  {
+   "id": "compe2",
+   "date": "2027-02-12",
+   "time": "",
+   "type": "compe",
+   "status": "ok",
+   "note": "Competencia en Cozumel"
+  },
+  {
+   "id": "compe3",
+   "date": "2027-02-13",
+   "time": "",
+   "type": "compe",
+   "status": "ok",
+   "note": "Competencia en Cozumel"
+  },
+  {
+   "id": "compe4",
+   "date": "2027-02-14",
+   "time": "",
+   "type": "compe",
+   "status": "ok",
+   "note": "Competencia en Cozumel"
+  }
+ ],
+ "alumnos": [
+  {
+   "id": "a1797010453173",
+   "nombre": "Cesar (Mr 50)",
+   "pbs": {
+    "DYNB": "0"
+   }
+  },
+  {
+   "id": "a1797010464591",
+   "nombre": "Analoth",
+   "pbs": {
+    "DYNB": "0"
+   }
+  },
+  {
+   "id": "a1797010523798",
+   "nombre": "San",
+   "pbs": {
+    "CNF": "30",
+    "CWT": "60",
+    "CWTB": "60",
+    "DNF": "80",
+    "DYN": "100",
+    "DYNB": "125",
+    "FIM": "56",
+    "MF_FRC": "25",
+    "STA_FULL": "4:00"
+   }
+  },
+  {
+   "id": "a1797010540885",
+   "nombre": "Rodo",
+   "pbs": {
+    "DYNB": "0"
+   }
+  },
+  {
+   "id": "a1797010698473",
+   "nombre": "Hiram",
+   "pbs": {
+    "DYNB": "0"
+   }
+  }
+ ],
+ "asistencia": [
+  {
+   "id": "n1797011179482__a1797010453173",
+   "sid": "n1797011179482",
+   "aid": "a1797010453173",
+   "nombre": "Cesar (Mr 50)"
+  },
+  {
+   "id": "n1797011179482__a1797010464591",
+   "sid": "n1797011179482",
+   "aid": "a1797010464591",
+   "nombre": "Analoth"
+  },
+  {
+   "id": "n1797011179482__a1797010523798",
+   "sid": "n1797011179482",
+   "aid": "a1797010523798",
+   "nombre": "San"
+  }
+ ],
+ "notas": [
+  {
+   "id": "n1797011179482__a1797010523798",
+   "sid": "n1797011179482",
+   "aid": "a1797010523798",
+   "nombre": "San",
+   "texto": "Divertido pero si me cansé, no en mi prime"
+  }
+ ]
+}
